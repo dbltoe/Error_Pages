@@ -1,0 +1,14 @@
+Error Pages -- changelog
+
+v1.0.0  2026-11-13
+  First version.
+  - 404 and 503 pages drawn as a hanging sign, with the store's logo and
+    colors, written as plain files into the store folder (404.shtml,
+    503.shtml, nddbc.html) and rebuilt whenever a setting changes.
+  - 404 page: the store owner's opening statement, likely reasons, a store
+    search, a Google site search, a link home and a one-click
+    Report This Error button.
+  - Tools > Error Pages: settings, a readability check for the colors,
+    Match My Store's Colors, previews and the list of reported addresses.
+  - An unknown main_page shows the same 404 page at the address asked for
+    (can be switched off).
