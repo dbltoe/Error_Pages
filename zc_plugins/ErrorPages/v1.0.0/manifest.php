@@ -28,7 +28,7 @@ if (function_exists('zen_is_superuser') && defined('SUPERUSER_PROFILE')) {
     $errpgShowReadme = zen_is_superuser();
 }
 $errpgGithubUrl = 'https://github.com/dbltoe/Error_Pages';
-$errpgForumUrl = '';
+$errpgForumUrl = 'https://www.zen-cart.com/threads/207496?page=1#post-1348037';
 
 /**
  * The Settings button: Tools > Error Pages, shown only once the plugin is

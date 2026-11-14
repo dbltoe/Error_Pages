@@ -120,6 +120,10 @@ No other file in your store is changed, and no template file is touched.
 - A missing product or category still gets Zen Cart's own "not found" message inside your store's pages. The plugin doesn't change those.
 - If your admin is on a different address than your storefront, Match My Store's Colors and the missing-address check can't read the storefront; set the colors by hand.
 
+## Support
+
+Error Pages is written and maintained by My Zen Cart Host (dbltoe). Questions and reports are welcome in the Zen Cart forum support thread (https://www.zen-cart.com/threads/207496?page=1#post-1348037), which is also linked from the plugin's panel in Plugin Manager. The source is on GitHub (https://github.com/dbltoe/Error_Pages).
+
 ## Changelog
 
 See `changelog.txt`. Version 1.0.0 is the first version.
