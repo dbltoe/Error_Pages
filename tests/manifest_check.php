@@ -105,14 +105,14 @@ foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator($PLUGIN, F
     $text = file_get_contents($f->getPathname());
     $all .= $text;
     if (strtolower($f->getExtension()) === 'php'
-        && (substr_count($text, '@license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0') !== 1 || strpos($text, '@package  ErrorPages') === false)) {
+        && (substr_count($text, '@license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0') !== 1 || strpos($text, '@package  ErrorPages') === false)) {
         $noHeader[] = $f->getFilename();
     }
 }
-check('every PHP file carries @package ErrorPages and the GPL v3 @license line, once' . ($noHeader ? ': ' . implode(', ', $noHeader) : ''), $noHeader === []);
-check('LICENSE is the canonical gnu.org GPL v3 text', md5(str_replace("\r\n", "\n", (string)@file_get_contents($ROOT . '/LICENSE'))) === '1ebbd3e34237af26da5dc08a4e440464');
+check('every PHP file carries @package ErrorPages and the GPL v2 @license line, once' . ($noHeader ? ': ' . implode(', ', $noHeader) : ''), $noHeader === []);
+check('LICENSE is the canonical gnu.org GPL v2 text', md5(str_replace("\r\n", "\n", (string)@file_get_contents($ROOT . '/LICENSE'))) === '570a9b3749dd0463a1778803b12a6dce');
 check('no zen-cart.com license URL anywhere (GNU URL only)', strpos($all, 'zen-cart.com/license') === false);
-check('nothing shipped says GPL v2', preg_match('~gpl-2\.0|old-licenses|Public License,? (V|version )2|GPL[ -]?v?2~i', $all) === 0);
+check('nothing shipped says GPL v3', preg_match('~gpl-3\.0|Public License,? (V|version )3(?![.\d])|GPL[ -]?v?3(?![.\d])|29 June 2007~i', $all) === 0);
 
 if ($state === 'not-installed') {
     // Each in a child PHP, so zen_is_superuser() can be defined three ways.

@@ -106,7 +106,7 @@ $all = implode("\n", $src);
 preg_match_all('~https?://[a-z0-9.-]+[a-z0-9/._-]*~i', preg_replace('~^.*@license.*$~m', '', $all), $m);
 $urls = array_values(array_unique($m[0]));
 sort($urls);
-check('the only outside addresses in the code: Google\'s search form, and the links in the guide', array_values(array_diff($urls, ['https://www.gnu.org/licenses/gpl-3.0.html'])) === ['https://www.google.com/search']
+check('the only outside addresses in the code: Google\'s search form, and the links in the guide', array_values(array_diff($urls, ['https://www.gnu.org/licenses/old-licenses/gpl-2.0.html'])) === ['https://www.google.com/search']
     || array_values(preg_grep('~^https://(www\.google\.com/search|www\.gnu\.org/|github\.com/dbltoe/|www\.zen-cart\.com/threads/)~', $urls, PREG_GREP_INVERT)) === []);
 check('no call-home, update check or tracking', preg_match('~myzencart|dbltoe\.com|analytics|gtag|pixel|beacon|sendBeacon|navigator\.userAgent~i', preg_replace('~My Zen Cart Host \(dbltoe\)|github\.com/dbltoe~', '', $all . file_get_contents(ep_repo_root() . '/README.md'))) === 0);
 

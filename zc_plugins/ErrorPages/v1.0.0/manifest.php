@@ -16,7 +16,7 @@
  * this plugin's installer refreshes it (at Install, Upgrade and Uninstall).
  *
  * @package  ErrorPages
- * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
+ * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 
 $errpgReadmeUrl = 'index.php?cmd=error_pages_readme';

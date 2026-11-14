@@ -21,12 +21,12 @@ check('README.md is in the plugin', is_file($PLUGIN . '/README.md'));
 check('no readme.html anywhere', !is_file($PLUGIN . '/readme.html') && !is_file($ROOT . '/readme.html'));
 check('the package-root README.md is byte-identical to the plugin\'s', is_file($ROOT . '/README.md') && md5_file($ROOT . '/README.md') === md5_file($PLUGIN . '/README.md'));
 check('the top block has the agreed shape', strpos($readme, "# Error Pages\n\nVersion " . ltrim($version, 'v')
-    . " \u{00B7} Zen Cart 1.5.8 through 3.0.0 \u{00B7} PHP 7.4 through 8.5 \u{00B7} GPL v3 \u{00B7} by My Zen Cart Host (dbltoe)\n\n") === 0);
+    . " \u{00B7} Zen Cart 1.5.8 through 3.0.0 \u{00B7} PHP 7.4 through 8.5 \u{00B7} GPL v2 \u{00B7} by My Zen Cart Host (dbltoe)\n\n") === 0);
 check('no path in it names a version folder (it would go stale)', preg_match('~zc_plugins/ErrorPages/v[0-9]~', $readme) === 0);
 check('it has at least 10 sections', preg_match_all('~^## ~m', $readme) >= 10);
 check('it ends with Changelog, then License', preg_match('~\n## Changelog\n\nSee `changelog\.txt`\.[^\n]+\n\n## License\n\n[^\n]+\n$~', $readme) === 1);
-check('it names the license: GPL version 3, with the GNU URL',
-    strpos($readme, 'Error Pages is free software under the GNU General Public License, version 3 (https://www.gnu.org/licenses/gpl-3.0.html); the full text is in `LICENSE`.') !== false);
+check('it names the license: GPL version 2, with the GNU URL',
+    strpos($readme, 'Error Pages is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`.') !== false);
 check('it carries the copyright sentence', strpos($readme, "Copyright \u{00A9} 2026 My Zen Cart Host (dbltoe).") !== false);
 check('it says how to open it once installed', strpos($readme, "Once it's installed, a superuser can open this guide from the **ReadMe** button in Plugin Manager.") !== false);
 check('LF line endings, no tabs', strpos($readme, "\r") === false && strpos($readme, "\t") === false);

@@ -9,7 +9,7 @@
  * Source must parse on PHP 7.4 (Zen Cart 1.5.8) and stay clean on PHP 8.5.
  *
  * @package  ErrorPages
- * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
+ * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU General Public License v2.0
  */
 
 if (!class_exists('ErrorPagesCore', false)) {
