@@ -1,6 +1,6 @@
 Error Pages -- changelog
 
-v1.0.0  2026-11-13
+v1.0.0  2026-11-14
   First version.
   - 404 and 503 pages drawn as a hanging sign, with the store's logo and
     colors, written as plain files into the store folder (404.shtml,
