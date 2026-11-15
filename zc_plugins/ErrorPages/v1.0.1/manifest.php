@@ -63,7 +63,7 @@ $errpgLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.0',
+    'pluginVersion' => 'v1.0.1',
     'pluginName' => 'Error Pages',
     'pluginDescription' =>
         'Gives the store its own 404 (page not found) and 503 (temporarily unavailable) pages: a hanging-sign page '

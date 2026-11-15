@@ -1,5 +1,10 @@
 Error Pages -- changelog
 
+v1.0.1  2026-11-15
+  License: GNU General Public License version 2. v1.0.0 shipped under
+  version 3, which the Zen Cart Plugins Library doesn't accept. No code
+  or setting changes; upgrading over v1.0.0 keeps every setting.
+
 v1.0.0  2026-11-14
   First version.
   - 404 and 503 pages drawn as a hanging sign, with the store's logo and

@@ -15,7 +15,7 @@
 if (!class_exists('ErrorPagesCore', false)) {
     class ErrorPagesCore
     {
-        public const VERSION = '1.0.0';
+        public const VERSION = '1.0.1';
 
         /** Written near the top of every file this plugin generates; how it knows a file is its own. */
         public const MARKER = '<!-- error-pages-plugin: generated file, rebuilt from Admin > Tools > Error Pages -->';

@@ -1,6 +1,6 @@
 # Error Pages
 
-Version 1.0.0 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 1.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
 
 Gives your store its own "page not found" (404) and "temporarily unavailable" (503) pages. Each is a simple hanging-sign page that carries your logo and your colors, and each is a plain file in the store folder, so it still shows when PHP or the database is down.
 
@@ -126,7 +126,7 @@ Error Pages is written and maintained by My Zen Cart Host (dbltoe). Questions an
 
 ## Changelog
 
-See `changelog.txt`. Version 1.0.0 is the first version.
+See `changelog.txt`. Version 1.0.1 moves the license to GPL v2; nothing else changed.
 
 ## License
 
