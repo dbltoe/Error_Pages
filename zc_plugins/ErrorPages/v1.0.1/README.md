@@ -124,6 +124,13 @@ No other file in your store is changed, and no template file is touched.
 
 Error Pages is written and maintained by My Zen Cart Host (dbltoe). Questions and reports are welcome in the Zen Cart forum support thread (https://www.zen-cart.com/threads/207496?page=1#post-1348037), which is also linked from the plugin's panel in Plugin Manager. The source is on GitHub (https://github.com/dbltoe/Error_Pages).
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `changelog.txt`. Version 1.0.1 moves the license to GPL v2; nothing else changed.

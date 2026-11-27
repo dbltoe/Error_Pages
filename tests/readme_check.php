@@ -126,7 +126,7 @@ $hosts = array_values(array_unique(array_map(static function ($u) {
     return (string)parse_url($u, PHP_URL_HOST);
 }, $urls[0])));
 sort($hosts);
-check('it links only the GNU license (plus GitHub or the forum once they exist)', array_diff($hosts, ['www.gnu.org', 'github.com', 'www.zen-cart.com']) === [] && in_array('www.gnu.org', $hosts, true));
+check('it links only the GNU license, GitHub, the forum and the two donation pages', array_diff($hosts, ['www.gnu.org', 'github.com', 'www.zen-cart.com', 'myzencartzone.com']) === [] && in_array('www.gnu.org', $hosts, true));
 
 section('American English, plain register');
 $texts = ['README.md' => $readme, 'changelog.txt' => (string)file_get_contents($PLUGIN . '/changelog.txt')];

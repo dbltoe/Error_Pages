@@ -107,8 +107,8 @@ preg_match_all('~https?://[a-z0-9.-]+[a-z0-9/._-]*~i', preg_replace('~^.*@licens
 $urls = array_values(array_unique($m[0]));
 sort($urls);
 check('the only outside addresses in the code: Google\'s search form, and the links in the guide', array_values(array_diff($urls, ['https://www.gnu.org/licenses/old-licenses/gpl-2.0.html'])) === ['https://www.google.com/search']
-    || array_values(preg_grep('~^https://(www\.google\.com/search|www\.gnu\.org/|github\.com/dbltoe/|www\.zen-cart\.com/threads/)~', $urls, PREG_GREP_INVERT)) === []);
-check('no call-home, update check or tracking', preg_match('~myzencart|dbltoe\.com|analytics|gtag|pixel|beacon|sendBeacon|navigator\.userAgent~i', preg_replace('~My Zen Cart Host \(dbltoe\)|github\.com/dbltoe~', '', $all . file_get_contents(ep_repo_root() . '/README.md'))) === 0);
+    || array_values(preg_grep('~^https://(www\.google\.com/search|www\.gnu\.org/|github\.com/dbltoe/|www\.zen-cart\.com/threads/|www\.zen-cart\.com/donate$|myzencartzone\.com/index\.php$)~', $urls, PREG_GREP_INVERT)) === []);
+check('no call-home, update check or tracking', preg_match('~myzencart|dbltoe\.com|analytics|gtag|pixel|beacon|sendBeacon|navigator\.userAgent~i', preg_replace('~My Zen Cart Host \(dbltoe\)|github\.com/dbltoe|https://myzencartzone\.com/index\.php\?main_page=page&id=215(?=\n)~', '', $all . file_get_contents(ep_repo_root() . '/README.md'))) === 0);
 
 section('the browser script on the admin screen');
 preg_match_all('~<script>(.*?)</script>~s', $admin, $m);
