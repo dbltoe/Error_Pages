@@ -12,3 +12,4 @@
 *.ico binary
 *.zip binary
 *.pdf binary
+tests             export-ignore
