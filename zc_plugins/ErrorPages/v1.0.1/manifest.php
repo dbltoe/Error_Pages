@@ -72,7 +72,7 @@ return [
         . 'into the store folder (404.shtml, 503.shtml, nddbc.html), so they still show when PHP or the database '
         . 'is down, and they are rebuilt whenever a setting changes. Settings are under Tools &gt; Error Pages.'
         . $errpgLinks,
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     'pluginId' => 0, // the Plugins Library listing id, once it has one
     'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
     'changelog' => 'changelog.txt',

@@ -1,6 +1,6 @@
 # Error Pages
 
-Version 1.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 1.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Gives your store its own "page not found" (404) and "temporarily unavailable" (503) pages. Each is a simple hanging-sign page that carries your logo and your colors, and each is a plain file in the store folder, so it still shows when PHP or the database is down.
 
@@ -122,7 +122,7 @@ No other file in your store is changed, and no template file is touched.
 
 ## Support
 
-Error Pages is written and maintained by My Zen Cart Host (dbltoe). Questions and reports are welcome in the Zen Cart forum support thread (https://www.zen-cart.com/threads/207496?page=1#post-1348037), which is also linked from the plugin's panel in Plugin Manager. The source is on GitHub (https://github.com/dbltoe/Error_Pages).
+Error Pages is written and maintained by myZenCartZone.com (dbltoe). Questions and reports are welcome in the Zen Cart forum support thread (https://www.zen-cart.com/threads/207496?page=1#post-1348037), which is also linked from the plugin's panel in Plugin Manager. The source is on GitHub (https://github.com/dbltoe/Error_Pages).
 
 ## Donations
 
@@ -137,4 +137,4 @@ See `changelog.txt`. Version 1.0.1 moves the license to GPL v2; nothing else cha
 
 ## License
 
-Error Pages is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
+Error Pages is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 myZenCartZone.com (dbltoe).
