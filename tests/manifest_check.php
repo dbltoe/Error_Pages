@@ -39,7 +39,7 @@ check('pluginVersion matches the folder: ' . $version, $manifest['pluginVersion'
 check('the shared class reports the same version', strpos(file_get_contents($PLUGIN . '/shared/ErrorPagesCore.php'), "const VERSION = '" . ltrim($version, 'v') . "';") !== false);
 check('changelog exists and leads with this version', is_file($PLUGIN . '/' . $manifest['changelog'])
     && preg_match('~^(v[0-9.]+)  \d{4}-\d\d-\d\d$~m', file_get_contents($PLUGIN . '/' . $manifest['changelog']), $m) === 1 && $m[1] === $version);
-check('declares 1.5.8 through 3.0', $manifest['zcVersions'] === ['v158', 'v200', 'v210', 'v220', 'v230', 'v300']);
+check('declares 1.5.8 through 3.0', $manifest['zcVersions'] === ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0']);
 check('author is the agreed string', $manifest['pluginAuthor'] === 'myZenCartZone.com (dbltoe)');
 check('pluginId is a bare integer', is_int($manifest['pluginId']) && preg_match("~'pluginId' => \d+,~", $src) === 1);
 check('the name is Error Pages', $manifest['pluginName'] === 'Error Pages');

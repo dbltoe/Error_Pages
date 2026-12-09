@@ -74,7 +74,7 @@ return [
         . $errpgLinks,
     'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     'pluginId' => 0, // the Plugins Library listing id, once it has one
-    'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $errpgGithubUrl,
     'pluginGroups' => [],
