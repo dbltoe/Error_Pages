@@ -1,6 +1,6 @@
 # Error Pages
 
-Version 1.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.0.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Gives your store its own "page not found" (404) and "temporarily unavailable" (503) pages. Each is a simple hanging-sign page that carries your logo and your colors, and each is a plain file in the store folder, so it still shows when PHP or the database is down.
 
@@ -133,7 +133,7 @@ This plugin is free. If it has saved you time or money, a donation is always wel
 
 ## Changelog
 
-See `changelog.txt`. Version 1.0.1 moves the license to GPL v2; nothing else changed.
+See `changelog.txt`. Version 1.0.2 adds Zen Cart 2.0.2, 2.1.1 and 2.2.3 to the supported versions; nothing in how the plugin works changed.
 
 ## License
 

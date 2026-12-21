@@ -63,7 +63,7 @@ $errpgLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.1',
+    'pluginVersion' => 'v1.0.2',
     'pluginName' => 'Error Pages',
     'pluginDescription' =>
         'Gives the store its own 404 (page not found) and 503 (temporarily unavailable) pages: a hanging-sign page '
@@ -73,8 +73,8 @@ return [
         . 'is down, and they are rebuilt whenever a setting changes. Settings are under Tools &gt; Error Pages.'
         . $errpgLinks,
     'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
-    'pluginId' => 0, // the Plugins Library listing id, once it has one
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'pluginId' => 3026, // the Plugins Library listing id, once it has one
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $errpgGithubUrl,
     'pluginGroups' => [],

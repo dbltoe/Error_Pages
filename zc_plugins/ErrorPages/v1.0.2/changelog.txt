@@ -1,5 +1,19 @@
 Error Pages -- changelog
 
+v1.0.2  2026-12-20
+  Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+  - The author shown in Plugin Manager and in the README is now
+    myZenCartZone.com (dbltoe).
+  - The README has a Donations section.
+  - The manifest lists Zen Cart versions in dotted form (v2.2.0, not
+    v220).
+  - The manifest now carries the plugin's Plugins Library ID, so Plugin
+    Manager can show when a newer version is available.
+  No setting changes, and nothing in how the plugin works changed;
+  upgrading over v1.0.1 keeps every setting. Put the v1.0.2 folder in
+  zc_plugins/ErrorPages/ beside the old one, then click Upgrade in
+  Admin > Modules > Plugin Manager.
+
 v1.0.1  2026-11-15
   License: GNU General Public License version 2. v1.0.0 shipped under
   version 3, which the Zen Cart Plugins Library doesn't accept. No code
